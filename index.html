@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Routine A1</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6a5cff, #ff6ec7);
+    color: white;
+}
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 30px 20px 50px;
+}
+h1 {
+    text-align: center;
+    font-size: 48px;
+    color: #ffe66d;
+    margin-bottom: 10px;
+}
+.subtitle {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+.section {
+    background: rgba(255,255,255,0.12);
+    padding: 22px;
+    border-radius: 22px;
+    margin-top: 22px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+h2 {
+    margin-top: 0;
+    color: #fff3a6;
+}
+ul {
+    columns: 2;
+    gap: 30px;
+    padding-left: 22px;
+}
+li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+.text-box {
+    font-size: 22px;
+    line-height: 2.1;
+}
+select {
+    padding: 7px 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    margin: 0 4px;
+    background: white;
+}
+button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    background: #ffe66d;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+}
+button:hover {
+    transform: scale(1.03);
+}
+.correct {
+    outline: 3px solid #7CFF8A;
+    background: #effff1;
+}
+.wrong {
+    outline: 3px solid #ff8080;
+    background: #fff1f1;
+}
+.result {
+    margin-top: 16px;
+    font-size: 20px;
+    font-weight: bold;
+}
+@media (max-width: 700px) {
+    h1 { font-size: 36px; }
+    .text-box { font-size: 19px; line-height: 1.9; }
+    ul { columns: 1; }
+    select { width: 100%; max-width: 220px; margin: 6px 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Daily Routine</h1>
+    <div class="subtitle">A1 Fill in the Gaps</div>
+
+    <div class="section">
+        <h2>Слова</h2>
+        <ul>
+            <li>get up — вставать</li>
+            <li>get dressed — одеваться</li>
+            <li>have breakfast — завтракать</li>
+            <li>go to school — идти в школу</li>
+            <li>go home — идти домой</li>
+            <li>have lunch — обедать</li>
+            <li>do homework — делать домашнее задание</li>
+            <li>watch TV — смотреть телевизор</li>
+            <li>go shopping — ходить по магазинам</li>
+            <li>go to bed — ложиться спать</li>
+            <li>have dinner — ужинать</li>
+            <li>sleep — спать</li>
+            <li>take a shower — принимать душ</li>
+            <li>go to the gym — ходить в спортзал</li>
+            <li>have coffee — пить кофе</li>
+            <li>wake up — просыпаться</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Fill in the gaps</h2>
+        <div class="text-box">
+            <p>Hello! My name is Tom. Every day I <select data-answer="wake up">
+                <option value="">Choose</option>
+                <option>go home</option>
+                <option>wake up</option>
+                <option>watch TV</option>
+                <option>have dinner</option>
+            </select> at 7 o’clock. Then I <select data-answer="get up">
+                <option value="">Choose</option>
+                <option>go shopping</option>
+                <option>get up</option>
+                <option>sleep</option>
+                <option>have lunch</option>
+            </select> and <select data-answer="take a shower">
+                <option value="">Choose</option>
+                <option>take a shower</option>
+                <option>go to school</option>
+                <option>have coffee</option>
+                <option>go to bed</option>
+            </select>.</p>
+
+            <p>After that, I <select data-answer="get dressed">
+                <option value="">Choose</option>
+                <option>watch TV</option>
+                <option>sleep</option>
+                <option>get dressed</option>
+                <option>go home</option>
+            </select> and <select data-answer="have breakfast">
+                <option value="">Choose</option>
+                <option>have breakfast</option>
+                <option>do homework</option>
+                <option>go shopping</option>
+                <option>go to the gym</option>
+            </select>. My mum and dad <select data-answer="have coffee">
+                <option value="">Choose</option>
+                <option>have coffee</option>
+                <option>have lunch</option>
+                <option>go to bed</option>
+                <option>sleep</option>
+            </select> in the kitchen.</p>
+
+            <p>At 8 o’clock I <select data-answer="go to school">
+                <option value="">Choose</option>
+                <option>go to school</option>
+                <option>watch TV</option>
+                <option>go shopping</option>
+                <option>have dinner</option>
+            </select>. I study, read, write and play with my friends. At 1 o’clock I <select data-answer="have lunch">
+                <option value="">Choose</option>
+                <option>get up</option>
+                <option>have lunch</option>
+                <option>go to the gym</option>
+                <option>take a shower</option>
+            </select> at school.</p>
+
+            <p>In the afternoon I <select data-answer="go home">
+                <option value="">Choose</option>
+                <option>go home</option>
+                <option>sleep</option>
+                <option>have coffee</option>
+                <option>get dressed</option>
+            </select>. Then I <select data-answer="do homework">
+                <option value="">Choose</option>
+                <option>watch TV</option>
+                <option>do homework</option>
+                <option>go shopping</option>
+                <option>have breakfast</option>
+            </select>. Sometimes I also <select data-answer="go shopping">
+                <option value="">Choose</option>
+                <option>sleep</option>
+                <option>go shopping</option>
+                <option>go to bed</option>
+                <option>have lunch</option>
+            </select> with my mum.</p>
+
+            <p>In the evening my family <select data-answer="have dinner">
+                <option value="">Choose</option>
+                <option>has dinner</option>
+                <option>have dinner</option>
+                <option>go to school</option>
+                <option>take a shower</option>
+            </select> together. After dinner I <select data-answer="watch TV">
+                <option value="">Choose</option>
+                <option>watch TV</option>
+                <option>get up</option>
+                <option>go home</option>
+                <option>have coffee</option>
+            </select> or read a book. On Tuesdays and Thursdays I <select data-answer="go to the gym">
+                <option value="">Choose</option>
+                <option>go to the gym</option>
+                <option>sleep</option>
+                <option>go shopping</option>
+                <option>have lunch</option>
+            </select>.</p>
+
+            <p>At 10 o’clock I <select data-answer="go to bed">
+                <option value="">Choose</option>
+                <option>go to bed</option>
+                <option>go to school</option>
+                <option>have dinner</option>
+                <option>get dressed</option>
+            </select> and <select data-answer="sleep">
+                <option value="">Choose</option>
+                <option>watch TV</option>
+                <option>have coffee</option>
+                <option>sleep</option>
+                <option>go shopping</option>
+            </select>. I like my daily routine!</p>
+        </div>
+
+        <button onclick="checkAnswers()">Check</button>
+        <div class="result" id="result"></div>
+    </div>
+</div>
+
+<script>
+function checkAnswers() {
+    const selects = document.querySelectorAll("select");
+    let correct = 0;
+
+    selects.forEach(sel => {
+        if (sel.value === sel.dataset.answer) {
+            sel.classList.add("correct");
+            sel.classList.remove("wrong");
+            correct++;
+        } else {
+            sel.classList.add("wrong");
+            sel.classList.remove("correct");
+        }
+    });
+
+    document.getElementById("result").textContent =
+        "Correct answers: " + correct + " / " + selects.length;
+}
+</script>
+
+</body>
+</html>
